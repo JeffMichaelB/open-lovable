@@ -1,0 +1,45 @@
+   ▲ Next.js 15.4.3 (Turbopack)
+   - Local:        http://localhost:3001
+   - Network:      http://172.30.0.2:3001
+   - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 900ms
+ ○ Compiling / ...
+ ✓ Compiled / in 4.4s
+ ⨯ ./app/globals.css
+Error evaluating Node.js code
+Error: Failed to load native binding
+    [at Object.<anonymous> (/workspace/node_modules/@tailwindcss/oxide/index.js:372:11)]
+    [at Module._compile (node:internal/modules/cjs/loader:1730:14)]
+    [at Object..js (node:internal/modules/cjs/loader:1895:10)]
+    [at Module.load (node:internal/modules/cjs/loader:1465:32)]
+    [at Function._load (node:internal/modules/cjs/loader:1282:12)]
+    [at TracingChannel.traceSync (node:diagnostics_channel:322:14)]
+    [at wrapModuleLoad (node:internal/modules/cjs/loader:235:24)]
+    [at Module.require (node:internal/modules/cjs/loader:1487:12)]
+    [at require (node:internal/modules/helpers:135:16)]
+    [at Object.<anonymous> (/workspace/node_modules/@tailwindcss/postcss/dist/index.js:1:1406)]
+Caused by: Error: Error: Cannot find module './tailwindcss-oxide.linux-x64-gnu.node'
+Require stack:
+- /workspace/node_modules/@tailwindcss/oxide/index.js,Error: Cannot find module '@tailwindcss/oxide-linux-x64-gnu'
+Require stack:
+- /workspace/node_modules/@tailwindcss/oxide/index.js
+    [at getProperError (turbopack:///[turbopack-node]/ipc/error.ts:28:10)]
+    [at structuredError (turbopack:///[turbopack-node]/ipc/index.ts:21:51)]
+    [at Object.sendError (turbopack:///[turbopack-node]/ipc/index.ts:174:14)]
+    [at run (turbopack:///[turbopack-node]/ipc/evaluate.ts:83:15)]
+    [at process.processTicksAndRejections (node:internal/process/task_queues:105:5)]
+
+Import trace:
+  ./app/globals.css [Client Component Browser]
+  ./app/layout.tsx [Server Component]
+
+
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 1119ms
+ GET / 500 in 5624ms
+ ✓ Compiled in 741ms
+ ✓ Compiled / in 13ms
+ GET / 200 in 861ms
+   Reload env: .env.local
